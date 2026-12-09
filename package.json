@@ -4,8 +4,8 @@
     "private": true,
     "description": "Vencord/Vesktop plugin that renders GitHub-style markdown tables inside Discord messages",
     "license": "GPL-3.0-or-later",
-    "author": "WispKits",
+    "author": "foostone",
     "scripts": {
-        "test": "node --experimental-strip-types test/parser.test.ts"
+        "test": "npx --yes esbuild@0.24.0 test/parser.test.ts --bundle --format=esm --platform=node --outfile=test/.build/parser.test.mjs && node test/.build/parser.test.mjs"
     }
 }

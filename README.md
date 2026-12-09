@@ -21,10 +21,10 @@ HTML tables in the message body.
 This is a **Vencord plugin**, not a standalone app. It must be built into Vencord
 (the client mod that Vesktop bundles).
 
-> Tested primarily as a parser. The full client build has not been run in the
-> authoring environment because there is no Vencord source tree there.
+> Tested on Ubuntu 26.04, Vencord 1.15.x + Vesktop 1.7.2. Parser + rule
+> registration + React element output verified end-to-end in a running Vesktop.
 
-### Option A — build Vencord with the plugin, point Vesktop at it
+### Option A — build Vencord with the plugin and point Vesktop at it
 
 1. Prerequisites
 
@@ -50,20 +50,26 @@ This is a **Vencord plugin**, not a standalone app. It must be built into Vencor
    pnpm build
    ```
 
-4. Point Vesktop at the build
+4. Point Vesktop at the build output
 
-   In Vesktop: **Settings → Vencord → Vencord Location** → select the built
-   Vencord directory (the one containing `dist/`). Restart Vesktop.
+   In Vesktop: **Settings → Vencord → Vencord Location** → select the directory
+   containing `dist/`. Restart Vesktop.
 
-   Alternatively set the env var before launching:
+   The location is persisted as `vencordDir` in
+   `~/.config/vesktop/state.json`, e.g.:
 
-   ```bash
-   VENCORD_DIR=/path/to/Vencord pnpm start   # or launch Vesktop
+   ```json
+   { "vencordDir": "/home/<user>/.local/share/vencord-markdowntables/dist" }
    ```
 
 ### Option B — userplugin folder (if your Vencord supports it)
 
 Copy the plugin source into `src/userplugins/markdownTables/`, then rebuild as above.
+
+### Enable the plugin
+
+After Vesktop loads the build, make sure the plugin is enabled in the Vencord
+settings (`plugins.MarkdownTables.enabled = true`). This repo does not force-enable it.
 
 ## Test
 

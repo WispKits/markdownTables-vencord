@@ -162,7 +162,7 @@ export default definePlugin({
     name: "MarkdownTables",
     description: "Renders GitHub-style markdown tables inside Discord messages.",
     tags: ["Chat", "Appearance"],
-    authors: [{ name: "WispKits", id: 0n }],
+    authors: [{ name: "foostone", id: 0n }],
     managedStyle,
 
     patches: [
