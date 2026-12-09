@@ -1,0 +1,47 @@
+/* MarkdownTables — Vencord/Vesktop plugin styles */
+
+.vc-markdownTables-root {
+    margin: 8px 0;
+    max-width: 100%;
+}
+
+.vc-markdownTables-scroll {
+    overflow-x: auto;
+    border: 1px solid var(--background-modifier-accent, rgba(255, 255, 255, 0.1));
+    border-radius: 6px;
+}
+
+.vc-markdownTables-table {
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.4;
+    min-width: 100%;
+}
+
+.vc-markdownTables-table th,
+.vc-markdownTables-table td {
+    padding: 6px 12px;
+    border: 1px solid var(--background-modifier-accent, rgba(255, 255, 255, 0.1));
+    vertical-align: top;
+}
+
+.vc-markdownTables-table thead th {
+    background: var(--background-secondary-alt, rgba(255, 255, 255, 0.06));
+    font-weight: 600;
+}
+
+.vc-markdownTables-table tbody tr:nth-child(even) {
+    background: var(--background-secondary, rgba(255, 255, 255, 0.03));
+}
+
+.vc-markdownTables-align-left {
+    text-align: left;
+}
+
+.vc-markdownTables-align-center {
+    text-align: center;
+}
+
+.vc-markdownTables-align-right {
+    text-align: right;
+}

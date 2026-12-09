@@ -1,0 +1,11 @@
+{
+    "name": "vencord-markdowntables",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Vencord/Vesktop plugin that renders GitHub-style markdown tables inside Discord messages",
+    "license": "GPL-3.0-or-later",
+    "author": "WispKits",
+    "scripts": {
+        "test": "node --experimental-strip-types test/parser.test.ts"
+    }
+}
